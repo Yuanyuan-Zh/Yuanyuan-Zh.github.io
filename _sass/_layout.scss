@@ -33,6 +33,38 @@ body.sticky-bottom-footer {
   max-width: v.$max-content-width;
 }
 
+// Homepage profile rail and reading column.
+.about-home-layout {
+  display: grid;
+  grid-template-columns: minmax(200px, 240px) minmax(0, 1fr);
+  column-gap: 4rem;
+  align-items: start;
+
+  > .profile {
+    float: none !important;
+    position: sticky;
+    top: 2rem;
+    width: 100%;
+    max-width: 240px;
+    margin: 0;
+    text-align: center;
+
+    img {
+      display: block;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .more-info {
+      text-align: center;
+    }
+  }
+
+  > .about-home-content {
+    min-width: 0;
+  }
+}
+
 // Profile
 .profile {
   img {
@@ -74,6 +106,16 @@ body.sticky-bottom-footer {
 }
 
 @media (max-width: 767px) {
+  .about-home-layout {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 2rem;
+
+    > .profile {
+      position: static;
+      justify-self: center;
+    }
+  }
+
   .profile.profile-sticky-right {
     position: static;
   }

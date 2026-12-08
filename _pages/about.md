@@ -8,13 +8,13 @@ hide_page_header: true
 
 
 profile:
-  align: right
-  fixed_middle_right: true
+  align: left
+  fixed_middle_right: false
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <div class="contact-icons" style="display: flex; gap: 1rem; justify-content: center; align-items: center;">
-      <span style="line-height: 1;">contact:</span>
+      <span style="line-height: 1;">connect:</span>
       <a href="mailto:yuanyuan.zhang@kuleuven.be" title="Email"><img src="/assets/img/contact/email1.png" alt="Email" style="height: 30px; width: 30px; object-fit: contain;"></a>
       <a href="https://linkedin.com/in/yuanyuan-zhang-731ab2273" target="_blank" title="LinkedIn"><img src="/assets/img/contact/linkedin1.png" alt="LinkedIn" style="height: 31px; width: 31px; object-fit: contain;"></a>
       <a href="/assets/img/contact/wechat_qr.jpeg" id="WeChatBtn" title="WeChat - Click to see QR code"><img src="/assets/img/contact/wechat11.png" alt="WeChat" style="height: 32px; width: 32px; object-fit: contain;"></a>
@@ -44,13 +44,13 @@ latest_posts:
 <div style="height: 1.25rem;"></div>
 
 
-#### Hello, I am Yuanyuan Zhang (张园园). <audio id="nameAudio" src="assets/audio/name-pronunciation.mp3" style="display: none;"></audio><a href="#" onclick="document.getElementById('nameAudio').play(); return false;" style="font-size: 0.9rem; margin-left: 0.3rem; cursor: pointer;">🔊</a> ####
+## Hello, I am Yuanyuan Zhang (张园园). <audio id="nameAudio" src="assets/audio/name-pronunciation.mp3" style="display: none;"></audio><a href="#" onclick="document.getElementById('nameAudio').play(); return false;" style="font-size: 0.9rem; margin-left: 0.3rem; cursor: pointer;">🔊</a> ##
 
-I recently graduated with a Ph.D. in Marketing from KU Leuven.
+I recently graduated with a PhD in Business Economics (Marketing) from KU Leuven.
 
 <div style="height: 2rem;"></div>
 
-#### Working papers ####
+## Working Papers ##
 
 **Consumers' Reactions to Non-integrated versus Integrated Price Reductions**  
 Zhang, Yuanyuan, Marco Kotschedoff, and Kathleen Cleeren.  
@@ -67,10 +67,10 @@ Zhang, Yuanyuan and Kathleen Cleeren.
 
 <div style="height: 1.25rem;"></div>
 
-#### Recent Update ####
+## Recent Update ##
 December 1, 2026 — [Public Defense at KU Leuven](https://www.linkedin.com/posts/congratulations-dr-yuanyuan-zhang-ugcPost-7535357272462364672-3Mnw/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAELndJUBg94-XgJo-bI54RG8-3prCi7MJp4) (Leuven, Belgium)
 
-June 11–13, 2026 — [ISMS Marketing Science Conference (Carcavelos, Portugal)](https://novasbe.maglr.com/2026-isms-marketing-science-conference)
+June 11–13, 2026 — [ISMS Marketing Science Conference](https://novasbe.maglr.com/2026-isms-marketing-science-conference) (Carcavelos, Portugal)
 
 <div style="height: 2rem;"></div>
 
@@ -89,7 +89,7 @@ June 11–13, 2026 — [ISMS Marketing Science Conference (Carcavelos, Portugal)
     "https://linkedin.com/in/yuanyuan-zhang-731ab2273"
   ],
   "email": "yuanyuan.zhang@kuleuven.be",
-  "description": "Yuanyuan Zhang recently graduated with a Ph.D. in Marketing from KU Leuven and specializes in marketing, consumer behavior, and pricing."
+  "description": "Yuanyuan Zhang recently graduated with a PhD in Business Economics (Marketing) from KU Leuven and specializes in marketing, consumer behavior, and pricing."
 }
 </script>
 

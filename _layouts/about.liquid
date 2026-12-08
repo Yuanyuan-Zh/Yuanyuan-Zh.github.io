@@ -32,7 +32,7 @@ layout: default
     </header>
   {% endunless %}
 
-  <article>
+  <article{% if page.permalink == '/' %} class="about-home-layout"{% endif %}>
     {% if page.profile %}
       {% assign profile_align = page.profile.align | default: 'right' %}
       {% assign profile_fixed_middle_right = page.profile.fixed_middle_right and profile_align == 'right' %}
@@ -58,7 +58,7 @@ layout: default
       </div>
     {% endif %}
 
-    <div class="clearfix{% if profile_fixed_middle_right %} content-with-fixed-profile{% endif %}">{{ content }}</div>
+    <div class="{% if page.permalink == '/' %}about-home-content{% else %}clearfix{% if profile_fixed_middle_right %} content-with-fixed-profile{% endif %}{% endif %}">{{ content }}</div>
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
