@@ -46,7 +46,7 @@ latest_posts:
 
 #### Hello, I am Yuanyuan Zhang (张园园). <audio id="nameAudio" src="assets/audio/name-pronunciation.mp3" style="display: none;"></audio><a href="#" onclick="document.getElementById('nameAudio').play(); return false;" style="font-size: 0.9rem; margin-left: 0.3rem; cursor: pointer;">🔊</a> ####
 
-I am a fifth-year Ph.D. candidate in Marketing at KU Leuven.
+I recently graduated with a Ph.D. in Marketing from KU Leuven.
 
 <div style="height: 2rem;"></div>
 
@@ -60,25 +60,23 @@ Zhang, Yuanyuan, Marco Kotschedoff, and Kathleen Cleeren.
 Zhang, Yuanyuan, Marco Kotschedoff, and Kathleen Cleeren.  
 <!--Reject and resubmit at *Journal of Marketing Research.*-->
 
-<div style="height: 2rem;"></div>
-
-#### Work in progress (selected) ####
-
 **Consumer Responses to Shrinkflation Warnings**  
 Zhang, Yuanyuan and Kathleen Cleeren.
 
+<div style="height: 2rem;"></div>
+
 <div style="height: 1.25rem;"></div>
 
-#### Upcoming presentation ####
-June 13, 2026 — ISMS Marketing Science Conference (Carcavelos, Portugal)
+#### Recent Update ####
+December 1, 2026 — [Public Defense at KU Leuven](https://www.linkedin.com/posts/congratulations-dr-yuanyuan-zhang-ugcPost-7535357272462364672-3Mnw/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAELndJUBg94-XgJo-bI54RG8-3prCi7MJp4) (Leuven, Belgium)
+
+June 11–13, 2026 — [ISMS Marketing Science Conference (Carcavelos, Portugal)](https://novasbe.maglr.com/2026-isms-marketing-science-conference)
 
 <div style="height: 2rem;"></div>
 
 <!-- SEO: Structured Data for Yuanyuan Zhang, KU Leuven -->
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
+
   "name": "Yuanyuan Zhang",
   "alternateName": "张园园",
   "affiliation": {
@@ -86,13 +84,12 @@ June 13, 2026 — ISMS Marketing Science Conference (Carcavelos, Portugal)
     "name": "KU Leuven",
     "url": "https://www.kuleuven.be/"
   },
-  "jobTitle": "PhD Candidate in Marketing",
   "url": "https://yuanyuanzhang.org",
   "sameAs": [
     "https://linkedin.com/in/yuanyuan-zhang-731ab2273"
   ],
   "email": "yuanyuan.zhang@kuleuven.be",
-  "description": "Yuanyuan Zhang is a PhD candidate at KU Leuven specializing in marketing, consumer behavior, and pricing."
+  "description": "Yuanyuan Zhang recently graduated with a Ph.D. in Marketing from KU Leuven and specializes in marketing, consumer behavior, and pricing."
 }
 </script>
 
