@@ -67,7 +67,7 @@ Zhang, Yuanyuan and Kathleen Cleeren.
 
 <div style="height: 1.25rem;"></div>
 
-## Recent update ##
+## Recent activities ##
 December 1, 2026 — [Public Defense at KU Leuven](https://www.linkedin.com/posts/congratulations-dr-yuanyuan-zhang-ugcPost-7535357272462364672-3Mnw/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAELndJUBg94-XgJo-bI54RG8-3prCi7MJp4) (Leuven, Belgium)
 
 June 11–13, 2026 — [ISMS Marketing Science Conference](https://novasbe.maglr.com/2026-isms-marketing-science-conference) (Carcavelos, Portugal)
