@@ -10,6 +10,8 @@ hide_page_header: true
 profile:
   align: left
   fixed_middle_right: false
+  image: profile-placeholder.svg
+  image_circular: true # crops the image to make it circular
   more_info: >
     <div class="contact-icons" style="display: flex; gap: 1rem; justify-content: center; align-items: center;">
       <span style="line-height: 1;">connect:</span>
