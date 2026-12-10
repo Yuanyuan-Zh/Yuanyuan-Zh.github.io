@@ -46,18 +46,18 @@ latest_posts:
 
 ## Hello, I am Yuanyuan Zhang (张园园). <audio id="nameAudio" src="assets/audio/name-pronunciation.mp3" style="display: none;"></audio><a href="#" onclick="document.getElementById('nameAudio').play(); return false;" style="font-size: 0.9rem; margin-left: 0.3rem; cursor: pointer;">🔊</a> ##
 
-I recently graduated with a PhD in Business Economics (Marketing) from KU Leuven.
+Incoming Assistant Professor in Marketing @ University of Leeds
 
 <div style="height: 2rem;"></div>
 
 ## Working Papers ##
 
 **Consumers' Reactions to Non-integrated versus Integrated Price Reductions**  
-Zhang, Yuanyuan, Marco Kotschedoff, and Kathleen Cleeren.  
+Zhang, Yuanyuan, [Marco Kotschedoff](https://kotsche.github.io/), and Kathleen Cleeren.  
 <!--Revise and resubmit at *Journal of Marketing.*-->
 
 **How Do Temporary VAT Cut Policies Change Consumer Prices?**  
-Zhang, Yuanyuan, Marco Kotschedoff, and Kathleen Cleeren.  
+Zhang, Yuanyuan, [Marco Kotschedoff](https://kotsche.github.io/), and Kathleen Cleeren.  
 <!--Reject and resubmit at *Journal of Marketing Research.*-->
 
 **Consumer Responses to Shrinkflation Warnings**  
