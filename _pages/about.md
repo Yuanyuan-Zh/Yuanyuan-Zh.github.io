@@ -10,7 +10,7 @@ hide_page_header: true
 profile:
   align: left
   fixed_middle_right: false
-  image: profile-photo.jpg
+  image: photo_crop.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
     <div class="contact-icons" style="display: flex; gap: 1rem; justify-content: center; align-items: center;">
