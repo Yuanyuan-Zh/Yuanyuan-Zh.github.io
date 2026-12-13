@@ -11,7 +11,7 @@ profile:
   align: left
   fixed_middle_right: false
   image: photo_crop.jpg
-  image_circular: true # crops the image to make it circular
+  image_circular: false # show the photo directly without a circular crop
   more_info: >
     <div class="contact-icons" style="display: flex; gap: 1rem; justify-content: center; align-items: center;">
       <span style="line-height: 1;">connect:</span>
