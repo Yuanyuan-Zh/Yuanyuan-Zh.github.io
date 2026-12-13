@@ -113,14 +113,19 @@ body.sticky-bottom-footer {
 @media (max-width: 767px) {
   .about-home-layout {
     grid-template-columns: minmax(0, 1fr);
-    row-gap: 2rem;
+    row-gap: 0.75rem;
 
     > .profile {
       position: static;
       justify-self: center;
-      width: min(280px, 100%);
-      max-width: 280px;
+      width: min(220px, 100%);
+      max-width: 220px;
       margin: 0;
+
+      img {
+        width: 220px;
+        max-width: 100%;
+      }
     }
   }
 
